@@ -31,3 +31,48 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# >>> auto: archivos innecesarios >>>
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vs/
+*.swp
+# Claude / IA local
+.claude/settings.local.json
+# SO
+.DS_Store
+Thumbs.db
+desktop.ini
+# Logs y temporales
+logs/
+*.log
+*.log.*
+*.tmp
+*.bak
+hs_err_pid*
+# Secretos y entornos locales
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+# Java / Maven / Gradle
+target/
+out/
+build/
+.gradle/
+*.class
+dependency-reduced-pom.xml
+HELP.md
+# <<< auto <<<
